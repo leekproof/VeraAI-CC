@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+html {
+	@apply scroll-smooth;
+}
+
+html:not(.dark) {
+	color-scheme: light;
+}
+
+html.dark {
+	color-scheme: dark;
+}
+
+/* Brutalist styles */
+* {
+	box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+	font-family: inherit;
+}
+
+button {
+	cursor: pointer;
+}
+
+/* Remove default form styles for a raw look */
+input:focus,
+select:focus,
+textarea:focus {
+	outline: none;
+}
+
+
